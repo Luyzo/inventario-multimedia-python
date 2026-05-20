@@ -2,7 +2,7 @@
 # Fase 5 - Evaluación Final POA
 # Fundamentos de Programación
 # Problema 3 - Inventario Multimedia
-# Autor: Tu Nombre
+# Autor: Luis Angel Gonzalez Barrios
 # ==========================================
 
 # Matriz de inventario audiovisual
